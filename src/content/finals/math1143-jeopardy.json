@@ -1,0 +1,142 @@
+{
+  "id": "1143-fin",
+  "title": "MATH 1143",
+  "sub": "Modules 2–6",
+  "cats": [
+    {
+      "name": "Rates & Functions",
+      "clues": [
+        [
+          "Find the average rate of change of f(x) = x<sup>2</sup> on [1, 4].",
+          "<span class=\"fr\"><span>16 − 1</span><span>3</span></span> = 5"
+        ],
+        [
+          "Find the domain of h(x) = <span class=\"fr\"><span>√(x − 1)</span><span>x − 4</span></span>.",
+          "x ≥ 1 and x ≠ 4"
+        ],
+        [
+          "A cyclist rides 12 m/s and is 15 m from the start at t = 3. Write d in terms of t.",
+          "d = 15 + 12(t − 3)"
+        ],
+        [
+          "f(x) = x<sup>2</sup> + 1 and g(x) = x − 3. Find f(g(5)).",
+          "g(5) = 2, so f(2) = 5"
+        ],
+        [
+          "Find the inverse of w = g(r) = <span class=\"fr\"><span>3r − 2</span><span>5</span></span>.",
+          "r = <span class=\"fr\"><span>5w + 2</span><span>3</span></span>"
+        ]
+      ]
+    },
+    {
+      "name": "Exponentials & Logs",
+      "clues": [
+        [
+          "Is 48, 36, 27, 20.25 (x = 0, 1, 2, 3) linear or exponential? Give the factor.",
+          "Exponential: each ratio is 0.75"
+        ],
+        [
+          "For f(x) = 12(1.3)<sup>x</sup>, find the ½-unit growth factor.",
+          "1.3<sup>0.5</sup> ≈ 1.1402"
+        ],
+        [
+          "Solve log(2x) = 1.",
+          "2x = 10<sup>1</sup>, so x = 5"
+        ],
+        [
+          "Solve 5<sup>x</sup> = 40.",
+          "x = <span class=\"fr\"><span>log 40</span><span>log 5</span></span> ≈ 2.292"
+        ],
+        [
+          "Fish drop from 500 to 380 in 4 years (exponential). How many years until half are left?",
+          "t = <span class=\"fr\"><span>4 log 0.5</span><span>log 0.76</span></span> ≈ 10.10 years"
+        ]
+      ]
+    },
+    {
+      "name": "Concavity & Shifts",
+      "clues": [
+        [
+          "A graph is increasing at a decreasing rate. Concave up or concave down?",
+          "Concave down"
+        ],
+        [
+          "Average rates of change on equal intervals: +3, +5, +7, +9. Describe the graph.",
+          "Increasing at an increasing rate: concave up"
+        ],
+        [
+          "Water is poured at a constant rate into a bottle that is narrow at the bottom and wide at the top. Concavity of height vs. volume?",
+          "Concave down (height rises fast, then slower)"
+        ],
+        [
+          "How is g(x) = (x − 2)<sup>2</sup> + 5 obtained from y = x<sup>2</sup>?",
+          "Shift right 2 and up 5; vertex (2, 5)"
+        ],
+        [
+          "(4, 10) is on y = f(x). What point is on y = f(2x)?",
+          "(2, 10): inputs are divided by 2"
+        ]
+      ]
+    },
+    {
+      "name": "Quadratics & Polynomials",
+      "clues": [
+        [
+          "What is the vertex of f(x) = a(x − h)<sup>2</sup> + k?",
+          "(h, k)"
+        ],
+        [
+          "Find the x-coordinate of the vertex of x<sup>2</sup> − 2x − 3.",
+          "<span class=\"fr\"><span>−b</span><span>2a</span></span> = 1"
+        ],
+        [
+          "If b<sup>2</sup> − 4ac < 0, how many x-intercepts are there?",
+          "None (no real roots)"
+        ],
+        [
+          "f(x) = (x − 2)<sup>2</sup>(x + 3). What does the graph do at x = 2? At x = −3?",
+          "Touches and turns at x = 2 (even multiplicity); crosses at x = −3"
+        ],
+        [
+          "Profit P(x) = −200x<sup>2</sup> + 2400x − 5500. Find the maximum profit.",
+          "Vertex at x = 6; P(6) = &#36;1,700"
+        ]
+      ]
+    },
+    {
+      "name": "Rational Functions",
+      "clues": [
+        [
+          "Horizontal asymptote of f(x) = <span class=\"fr\"><span>4x</span><span>x + 6</span></span>?",
+          "y = 4"
+        ],
+        [
+          "Horizontal asymptote of f(x) = <span class=\"fr\"><span>x + 7</span><span>x<sup>2</sup> − 4</span></span>?",
+          "y = 0 (bottom degree is bigger)"
+        ],
+        [
+          "f(x) = <span class=\"fr\"><span>3x − 6</span><span>x + 3</span></span>. Find the vertical asymptote and the x-intercept.",
+          "VA x = −3; x-intercept (2, 0)"
+        ],
+        [
+          "Find the y-intercept of f(x) = <span class=\"fr\"><span>x + 1</span><span>(x − 2)(x + 4)</span></span>.",
+          "f(0) = <span class=\"fr\"><span>1</span><span>−8</span></span> = −0.125"
+        ],
+        [
+          "Deer: f(t) = <span class=\"fr\"><span>40(3t + 20)</span><span>0.01t + 5</span></span>. What happens in the long run?",
+          "<span class=\"fr\"><span>120t</span><span>0.01t</span></span> → 12,000 deer"
+        ]
+      ]
+    }
+  ],
+  "dd": [
+    3,
+    4
+  ],
+  "final": {
+    "cat": "Build a Polynomial",
+    "q": "Write a degree-4 polynomial with a double root at x = −1, single roots at x = 2 and x = 5, and f(0) = 20.",
+    "a": "f(x) = 2(x + 1)<sup>2</sup>(x − 2)(x − 5), since f(0) = 10a = 20 gives a = 2"
+  },
+  "step": 100
+}
